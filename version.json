@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "whatsNew": "Universal 1080p support and bug fixes",
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "whatsNew": "• Added YouTube & Shorts video downloads (up to 1080p)\n• Added Bangla & English language toggle in Settings\n• Added Light, Dark & System theme modes\n• Added In-App What's New update dialog",
   "landingPageUrl": "https://t.me/SocialVideoSaver"
 }

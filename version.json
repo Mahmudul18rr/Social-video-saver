@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
-  "whatsNew": "Performance Improvement\n• Fixed YouTube 720p & 1080p Full HD downloads\n• Much faster YouTube speeds with 4 MB chunked streaming\n• Fixed background download Queued stalls & timeouts\n• Added GitHub & Telegram update download options",
+  "versionCode": 6,
+  "versionName": "1.2.2",
+  "whatsNew": "UI & Performance Improvement\n• Redesigned compact Settings page with segmented Theme & Language pills\n• Fixed YouTube 720p & 1080p Full HD downloads + 4 MB chunked speeds\n• Added mandatory auto-popup update check with GitHub & Telegram choices",
   "landingPageUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/latest",
   "githubUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/latest",
   "telegramUrl": "https://t.me/SocialVideoSaver"

@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
-  "whatsNew": "• Added YouTube & Shorts video downloads (up to 1080p)\n• Added Bangla & English language toggle in Settings\n• Added Light, Dark & System theme modes\n• Added In-App What's New update dialog",
+  "versionCode": 5,
+  "versionName": "1.2.1",
+  "whatsNew": "Performance Improvement\n• Fixed YouTube 720p & 1080p Full HD downloads (resolved 403 errors)\n• Faster YouTube download speeds with 4 MB chunked streaming\n• Fixed background download Queued stalls & large file timeouts\n• Improved What's New update check reliability",
   "landingPageUrl": "https://t.me/SocialVideoSaver"
 }

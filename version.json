@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.0",
+  "versionCode": 8,
+  "versionName": "1.3.1",
   "mandatory": true,
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v1.3.0/SocialVideoSaver-v1.3.0.apk",
-  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v1.3.0",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v1.3.1/SocialVideoSaver-v1.3.1.apk",
+  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v1.3.1",
   "telegramUrl": "https://t.me/SocialVideoSaver",
-  "whatsNew": "• 1-Tap In-App Auto-Updater with live download progress & instant install\n• Fixed fullscreen/rotation resetting video back to 0:00\n• Pro Video Player: double-tap ±10s, brightness/volume/seek swipe gestures, Fit/Fill/Zoom, Screen Lock, 0.5x–2x speed, PiP & Next/Previous"
+  "whatsNew": "• Complete UI Redesign for Home, Downloads & Library with dark-navy polish\n• Home: platform chips, live link detection, 3-step guide & download stats\n• Downloads: Active & Completed sections with Watch, Share, Delete & Clear finished\n• Library: device storage summary bar, filter chips with counts & multi-select hint\n• Updated save folder names to Social Video Saver & cleaned Settings version badge"
 }

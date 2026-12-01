@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.3.1",
+  "versionCode": 9,
+  "versionName": "1.4.0",
   "mandatory": true,
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v1.3.1/SocialVideoSaver-v1.3.1.apk",
-  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v1.3.1",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v1.4.0/SocialVideoSaver-v1.4.0.apk",
+  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v1.4.0",
   "telegramUrl": "https://t.me/SocialVideoSaver",
-  "whatsNew": "• Complete UI Redesign for Home, Downloads & Library with dark-navy polish\n• Home: platform chips, live link detection, 3-step guide & download stats\n• Downloads: Active & Completed sections with Watch, Share, Delete & Clear finished\n• Library: device storage summary bar, filter chips with counts & multi-select hint\n• Updated save folder names to Social Video Saver & cleaned Settings version badge"
+  "whatsNew": "• Audio-Only Download (M4A) for YouTube videos, music & podcasts\n• Continue Watching: resumes videos where you left off with Library progress bars\n• Rename Before Download on the Preview screen\n• Offline Local Crash Log viewer/export in Settings"
 }

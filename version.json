@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5.0",
+  "versionCode": 11,
+  "versionName": "2.0.0",
   "mandatory": true,
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v1.5.0/SocialVideoSaver-v1.5.0.apk",
-  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v1.5.0",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.0.0/SocialVideoSaver-v2.0.0.apk",
+  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v2.0.0",
   "telegramUrl": "https://t.me/SocialVideoSaver",
-  "whatsNew": "• X (Twitter) Support: Download public videos and GIFs from x.com / twitter.com\n• Improved Pinterest pin.it short-link handling\n• Polished Light Mode contrast and surfaces\n• Updated Media3 muxer APIs"
+  "whatsNew": "• Background Update Notifications when a new version is released\n• Open in Browser fallback button on fetch-failed screens\n• In-App Help & Troubleshooting guide (?) on Home\n• First-launch Welcome Onboarding guide"
 }

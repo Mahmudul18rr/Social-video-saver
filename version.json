@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0.1",
+  "versionCode": 13,
+  "versionName": "2.1.0",
   "mandatory": true,
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.0.1/SocialVideoSaver-v2.0.1.apk",
-  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v2.0.1",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.1.0/SocialVideoSaver-v2.1.0.apk",
+  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v2.1.0",
   "telegramUrl": "https://t.me/SocialVideoSaver",
-  "whatsNew": "• Background Update Notifications when a new version is released\n• In-App Help & Troubleshooting guide (?) on Home\n• First-launch Welcome Onboarding guide"
+  "whatsNew": "• Cleaner borderless UI with pill-shaped Fetch button and soft elevation\n• Streamlined Home header for YouTube, Facebook, Instagram & Pinterest\n• Background update notifications, In-App Help (?) & Welcome Onboarding"
 }

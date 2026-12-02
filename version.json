@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.0",
+  "versionCode": 10,
+  "versionName": "1.5.0",
   "mandatory": true,
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v1.4.0/SocialVideoSaver-v1.4.0.apk",
-  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v1.4.0",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v1.5.0/SocialVideoSaver-v1.5.0.apk",
+  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v1.5.0",
   "telegramUrl": "https://t.me/SocialVideoSaver",
-  "whatsNew": "• Audio-Only Download (M4A) for YouTube videos, music & podcasts\n• Continue Watching: resumes videos where you left off with Library progress bars\n• Rename Before Download on the Preview screen\n• Offline Local Crash Log viewer/export in Settings"
+  "whatsNew": "• X (Twitter) Support: Download public videos and GIFs from x.com / twitter.com\n• Improved Pinterest pin.it short-link handling\n• Polished Light Mode contrast and surfaces\n• Updated Media3 muxer APIs"
 }

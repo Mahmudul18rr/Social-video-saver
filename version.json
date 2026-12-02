@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0.0",
+  "versionCode": 12,
+  "versionName": "2.0.1",
   "mandatory": true,
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.0.0/SocialVideoSaver-v2.0.0.apk",
-  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v2.0.0",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.0.1/SocialVideoSaver-v2.0.1.apk",
+  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v2.0.1",
   "telegramUrl": "https://t.me/SocialVideoSaver",
-  "whatsNew": "• Background Update Notifications when a new version is released\n• Open in Browser fallback button on fetch-failed screens\n• In-App Help & Troubleshooting guide (?) on Home\n• First-launch Welcome Onboarding guide"
+  "whatsNew": "• Background Update Notifications when a new version is released\n• In-App Help & Troubleshooting guide (?) on Home\n• First-launch Welcome Onboarding guide"
 }

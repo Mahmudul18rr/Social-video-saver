@@ -1,9 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.2.9",
-  "mandatory": true,
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.2.9/SocialVideoSaver-v2.2.9.apk",
-  "releaseUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/tag/v2.2.9",
-  "telegramUrl": "https://t.me/SocialVideoSaver",
-  "whatsNew": "• Android 12+ SplashScreen API for smooth startup transition\n• Material You Adaptive App Icon support\n• Memory & Battery tuning (Coil cache & WorkManager battery-not-low constraint)\n• Smoother Home stats & responsive tablet/landscape polish"
+  "versionCode": 17,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.4.0/SocialVideoSaver-v2.4.0.apk",
+  "whatsNew": "Premium dark UI, size reduced to 5.9 MB, download bugs fixed, faster and more stable."
 }

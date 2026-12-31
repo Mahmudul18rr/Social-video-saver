@@ -1,1 +1,7 @@
-{"versionCode":30,"versionName":"2.6.5","apkUrl":"https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.6.5/SocialVideoSaver-v2.6.5.apk","whatsNew":"Direct HTTP/HTTPS file download added — paste any file link (zip, apk, pdf, mp3 and more) and it downloads multi-thread like a download manager, with pause and resume. Saved to Download/Social Video Saver.","mandatory":true}
+{
+  "versionCode": 32,
+  "versionName": "2.6.7",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.6.7/SocialVideoSaver-v2.6.7.apk",
+  "mandatory": true,
+  "whatsNew": "Premium animation UI, bug fixes and loading screen improvements"
+}

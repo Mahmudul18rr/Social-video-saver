@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "2.7.1",
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.7.1/SocialVideoSaver-v2.7.1.apk",
+  "versionCode": 37,
+  "versionName": "2.7.2",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.7.2/SocialVideoSaver-v2.7.2.apk",
   "mandatory": true,
-  "whatsNew": "MP3 download support and a premium UI refresh."
+  "whatsNew": "Light theme fix."
 }

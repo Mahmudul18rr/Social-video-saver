@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "2.6.8",
-  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.6.8/SocialVideoSaver-v2.6.8.apk",
+  "versionCode": 34,
+  "versionName": "2.6.9",
+  "apkUrl": "https://github.com/Mahmudul18rr/Social-video-saver/releases/download/v2.6.9/SocialVideoSaver-v2.6.9.apk",
   "mandatory": true,
-  "whatsNew": "Premium animation UI, bug fixes and loading screen improvements"
+  "whatsNew": "Bug fixes and improvements"
 }
